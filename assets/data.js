@@ -92,7 +92,7 @@ const cards = [
   P('Anna Kononenko','Анна','16 Jul 1913 (old calendar), Velyki Kanivtsi',U,0,0,[['Baptism',FS+'6XC3-3QH1','bap1913a']])]],
 
 ['vol','k',3,'3/4',[
-  P('Volodymyr Kononenko','Володимир Кононенко · Wladimir','13 Jul 1893 (old calendar; 25 Jul modern), Velyki Kanivtsi','After 23 Jun 1944, place not known',0,'Married Marfa about 1915–25, place not known.',[['Baptism',FS+'6XC9-KC7H','bap1893v'],['1944 list',AR+'71019687','leipzig44']])]],
+  P('Volodymyr Kononenko','Володимир Кононенко · Wladimir','13 Jul 1893 (old calendar; 25 Jul modern), Velyki Kanivtsi','After 23 Jun 1944, place not known',0,'Married Marfa about 1915–25, place not known. A portrait with number tag 287, probably of him, is on the page about Mykola\u2019s path.',[['Baptism',FS+'6XC9-KC7H','bap1893v'],['1944 list',AR+'71019687','leipzig44']])]],
 
 ['mar','m',3,'4/5',[
   P('Marfa Vasylivna Mishalow','Марфа Мішалова · Kononenko, Schpatschenko','28 Aug 1897, Chornobai','10 Sep 1987, Trenton, New Jersey','Morrisville Cemetery, Pennsylvania',0,[['Grave',FG+'69311204/marfa-schpatschenko','fgMarfa'],['Augsburg card',AR+'73049268','augsMarfa']])]],

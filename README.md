@@ -10,7 +10,7 @@ Two views:
 - **The family tree** — a pan-and-zoom chart, with line styles showing how
   certain each link is, followed by the conflicts, the gaps and the people
   found but not placed.
-- **Mykola's path** — seventeen steps from birth to burial, each graded by
+- **Mykola's path** — eighteen steps from birth to burial, each graded by
   what actually proves it.
 
 ## Running it
@@ -46,8 +46,8 @@ index.html            the shell: header, tabs, both views, footer
 assets/style.css      all styling
 assets/records.js     the document catalogue — transcriptions and citations
 assets/data.js        the people, the links between them, the conflicts
-assets/timeline.js    Mykola's seventeen steps
-assets/img/           photographs of papers kept by the family
+assets/timeline.js    Mykola's eighteen steps
+assets/img/           photographs of papers and prints kept by the family
 assets/app.js         tabs, tree drawing, timeline, document panel
 robots.txt
 ```
@@ -81,7 +81,7 @@ panel says which, and the difference matters.
 
 ## On record images
 
-The pictures in `assets/img/` are the family's own papers, with fingerprints
+The pictures in `assets/img/` are the family's own papers and photographs, with fingerprints
 cropped out and photo metadata removed. Scans from archives are deliberately
 **not** reproduced.
 

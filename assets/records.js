@@ -553,14 +553,80 @@ Stamps   Employment Exchange, Ipswich, 24 AUG 1948
 },
 
 portrait: {
-  t: 'Portrait with a number tag',
+  t: 'Portraits of Mykola with tag 289',
+  d: 'Not dated; probably summer 1944',
+  r: 'Family papers',
+  c: 'Two prints of one photograph of Mykola Kononenko, the second trimmed and stamped in red. Kept by him; identified and photographed by the family, December 2026.',
+  seen: 'original',
+  img: [['portrait-289.jpg','Mykola as a young man in a worn work shirt with a tag numbered 289 on his pocket'],
+        ['portrait-289-wola.jpg','A trimmed print of the same portrait with a red stamp reading WOLA']],
+  note:
+`<p>The family identifies this as Mykola. His tag reads <b>289</b>. The faint marks to the left of it look like small sideways print, which the tag in the other portrait also has.</p>
+<p><b>The red stamp</b> reads WOLA. That was the name of the camps where the Leipzig aircraft firm ATG housed its workers, probably short for <i>Wohnlager</i>, residential camp. The memorial at Leipzig lists them on <a href="https://www.zwangsarbeit-in-leipzig.de/karte" target="_blank" rel="noopener noreferrer">its map of the city&rsquo;s forced labour camps</a>.</p>
+<p><b>Which camp</b> is not settled. The fainter line below seems to begin &ldquo;Leipzig&rdquo;, followed by N 21 or W 31. N 21 would suggest Wola 2, at Zschortauer Stra&szlig;e 22; W 31 would suggest Wola 3, at Pistorisstra&szlig;e 2.</p>
+<p>The photograph has no date. Summer 1944 is an estimate, from the time he is known to have worked for ATG.</p>`
+},
+
+portrait287: {
+  t: 'Portrait of a man with tag 287, probably Volodymyr',
+  d: 'Not dated; probably summer 1944',
+  r: 'Family papers',
+  c: 'Photograph of a man wearing tag 287, with a handwritten note on the back. Kept by Mykola Kononenko; photographed by the family, December 2026.',
+  seen: 'original',
+  img: [['portrait-287.jpg','A man with a mustache in a worn work jacket, with a tag numbered 287']],
+  note:
+`<p><b>Probably Volodymyr Kononenko, Mykola&rsquo;s father.</b> The family thinks it is him, and the number supports it. The Leipzig list of 23 June 1944 has Volodymyr on line 72, Marfa on 73 and Mykola on 74. The tags are spaced the same way: 287 here and 289 on Mykola.</p>
+<p>That would make 288 Marfa&rsquo;s number. No photograph with that tag has been found.</p>
+<p>No name is written on the photograph, so this is not proof.</p>`
+},
+
+note287: {
+  t: 'Note to Kolya, on the back of portrait 287',
   d: 'Not dated',
   r: 'Family papers',
-  c: 'Photograph of Mykola Kononenko, date and place not known. Kept by him; identified and photographed by the family, December 2026.',
+  c: 'Handwritten note in Ukrainian on the back of the portrait with tag 287. Kept by Mykola Kononenko; photographed by the family, December 2026.',
   seen: 'original',
-  img: [['portrait-289.jpg','Mykola as a young man in a worn work shirt with a tag numbered 289 on his pocket']],
+  img: [['portrait-287-back.jpg','Handwritten note in blue ink in Ukrainian on the back of the portrait']],
+  text:
+`Коля
+виселаю
+тобе хвото
+карточку
+[one word unclear] на па
+мят
+
+[In translation]
+Kolya, I am sending you a photograph.
+[Keep it?] as a memento.`,
   note:
-`<p>The family identifies this as Mykola. The tag reads 289 with part of another digit in front, most likely a 3 or an 8, so the full number may be 3289 or 8289. It matches neither his Leipzig work card (6990) nor his Rimini booklet (8553). Where and when it was taken is not known.</p>`
+`<p>Kolya is short for Mykola. The spelling follows speech.</p>
+<p>The note was written when Mykola and the sender were apart. If Volodymyr wrote it, he was alive after Mykola left the family. But it is not signed or dated, and Marfa or someone else could have sent it.</p>
+<p>A letter known to be in his or Marfa&rsquo;s handwriting could settle who wrote it.</p>`
+},
+
+signpost: {
+  t: 'Photograph of a camp signpost',
+  d: 'Not dated; probably 1945 – 1947',
+  r: 'Family papers',
+  c: 'Photograph of a camp signpost in Ukrainian and English. Kept by Mykola Kononenko, and taken by him according to the family; photographed by the family, December 2026.',
+  seen: 'original',
+  img: [['signpost.jpg','Signpost in Ukrainian and English beside camp huts, pointing to regiments, a hospital, the camp police and a church']],
+  text:
+`Kyivska Street
+
+1st to 5th Regiments
+Artillery Regiment
+Technical Regiment
+Reserve Regiment
+Youth Battalion
+Workshop Company
+Camp Hospital
+Engineer Battalion
+Camp Police
+Working Company
+To Church`,
+  note:
+`<p>The signs are in Ukrainian and English. The photograph does not name the camp, but the street name and the regiments fit descriptions of the Ukrainian camp at Rimini, where Mykola was held in September 1946.</p>`
 },
 
 capbadge: {

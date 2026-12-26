@@ -36,13 +36,17 @@ const TIMELINE = [
   body:'Mykola is on line 74 with his parents and sisters, four days before he turned 17. His occupation is given as \u201cH.-Arb.\u201d, most likely Hilfsarbeiter, an unskilled labourer. ATG was a Leipzig arms firm that built aircraft with forced labour. The list has his birth date as 8 October 1927.',
   docs:['leipzig44'] },
 
+{ ev:'likely', when:'Probably summer 1944', t:'Photographed with number tags', where:'ATG workers\u2019 camp, Leipzig',
+  body:'Mykola wears tag 289, and one print is stamped WOLA, the name of ATG\u2019s workers\u2019 camps. The man with tag 287 is probably his father, Volodymyr: the two are also two lines apart on the June list, with Marfa between them. Neither photo has a name or date on it.',
+  docs:['portrait','portrait287','leipzig44'], pics:['portrait','portrait287'] },
+
 { ev:'proven', when:'8 August 1944', t:'Still a forced labourer in Leipzig', where:'ATG Maschinenbau, Schönauer Straße 101, Leipzig',
   body:'The Leipzig employment office issued him a work card as an Ostarbeiter, the German label for workers taken from the occupied Soviet lands. He was a metalworker\u2019s helper.',
   docs:['workcard44'], pics:['workcard44'] },
 
 { ev:'likely', when:'After June 1944', t:'Separated from his mother and sisters', where:'Place not known',
-  body:'The family was still together on 23 June 1944. After the war Marfa and Nadia have cards from Augsburg, in the American zone of Germany, while Mykola was held in Italy. Marfa\u2019s card calls her a widow.',
-  docs:['augsMarfa','augsNadia'] },
+  body:'The family was still together on 23 June 1944. After the war Marfa and Nadia have cards from Augsburg, in the American zone of Germany, while Mykola was held in Italy. Marfa\u2019s card calls her a widow. At some point the photo of the man with tag 287 was sent to him with a note on the back: \u201cKolya, I am sending you a photograph.\u201d It is not signed or dated.',
+  docs:['augsMarfa','augsNadia','note287'], pics:['note287'] },
 
 { ev:'likely', when:'Between August 1944 and May 1945', t:'A soldier on the German side', where:'Unit and place not known',
   body:'His camp booklet of 1946 lists him as an infantry rifleman trained on German weapons, so he became a soldier after his work card was issued and before Germany surrendered. The unit was most likely the Galicia Division of the Waffen-SS, because most of the men at Rimini came from it, but no paper names it. Whether he was forced or volunteered is not known, and nothing found shows that he saw combat.',
@@ -53,8 +57,8 @@ const TIMELINE = [
   docs:['rimini46'] },
 
 { ev:'proven', when:'28 September 1946', t:'Prisoner at Rimini', where:'British camp for Ukrainian soldiers, Rimini, Italy',
-  body:'The camp issued him booklet No. 8553. It gives his trade as electrical technician. The war had been over for more than a year, but these men were held while the Allies decided what to do with them; the Soviet Union wanted them back.',
-  docs:['rimini46'], pics:['rimini46'] },
+  body:'The camp issued him booklet No. 8553. It gives his trade as electrical technician. The war had been over for more than a year, but these men were held while the Allies decided what to do with them; the Soviet Union wanted them back. The signpost is from a photo he kept, and the family says he took it. It does not name the camp, but it fits Rimini.',
+  docs:['rimini46','signpost'], pics:['rimini46','signpost'] },
 
 { ev:'likely', when:'May – June 1947', t:'Shipped to Britain as a prisoner', where:'Venice to Britain',
   body:'About 8,500 Ukrainians from Rimini were moved by sea from Venice to prisoner-of-war camps in Britain in these two months. He was at Rimini before the move and in a British camp after it. No list naming him has been seen.',
