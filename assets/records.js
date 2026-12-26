@@ -523,7 +523,7 @@ Signed by Ohliuk Mykola, ensign and company commander,
 and by a battalion commander, Dliaboha?`,
   note:
 `<p><b>What it shows.</b> Mykola was at Rimini, Italy, in September 1946, listed as an infantryman and trained on German weapons. Rimini was a British camp for Ukrainian soldiers who had surrendered while serving on the German side.</p>
-<p><b>His trade</b> is written as &ldquo;&#1077;&#1083;&#1077;&#1082;&#1090;&#1088;&#1086;&#1090;&#1077;&#1093;&#1085;.&rdquo;, short for electrical technician. The booklet does not say where he learned it.</p>
+<p><b>His trade</b> is written as &ldquo;&#1077;&#1083;&#1077;&#1082;&#1090;&#1088;&#1086;&#1090;&#1077;&#1093;&#1085;.&rdquo;, short for electrical technician. The booklet does not say where he learned it. He told his family that he had learned the trade, and they remember him doing a lot of electrical work in New Jersey.</p>
 <p><b>What it does not show.</b> It names no unit, does not say how or when he joined, and records no combat, wound or award. The entries for his next of kin and his post are blank.</p>
 <p><b>The two signatures</b> point to the camp&rsquo;s Youth Battalion. A <a href="https://diasporiana.org.ua/istoriya/133-persha-ukrayinska-diviziya-una-u-britanskomu-poloni-v-italiyi-rimini-1945-1947-zb-1/" target="_blank" rel="noopener noreferrer">1979 book on the camp</a> shows Mykola Ohliuk among its officers, and gives Captain Mykhailo Dliaboha as its commander on this date. The second signature is harder to read, but his rank and post fit.</p>`
 },
@@ -533,7 +533,7 @@ riminibook: {
   d: 'Published 1979, about 1945 – 1947',
   r: 'Diasporiana',
   u: 'https://diasporiana.org.ua/istoriya/133-persha-ukrayinska-diviziya-una-u-britanskomu-poloni-v-italiyi-rimini-1945-1947-zb-1/',
-  c: 'Vsevolod Budnyi (ed.), Rimini 1945\u20131947: First Ukrainian Division of the Ukrainian National Army in British Internment in Italy, vol. 1, New York, 1979. In Ukrainian. Pages 7, 66, 98\u2013101 and 276.',
+  c: 'Vsevolod Budnyi (ed.), Rimini 1945\u20131947: First Ukrainian Division of the Ukrainian National Army in British Internment in Italy, vol. 1, New York, 1979. In Ukrainian. Pages 7, 66, 98\u2013101, 269 and 276.',
   seen: 'original',
   text:
 `Youth Battalion            formed 20 August 1945, for the
@@ -542,6 +542,7 @@ At the start               12 officers, 288 youths
 Newspaper                  edited by Ensign Mykola Ohliuk
 Commander, 27 March 1946
 to 8 March 1947            Captain Mykhailo Dliaboha [p. 101]
+Secondary Technical School opened 25 June 1946 [p. 269]
 Men from central and
 eastern Ukraine            850 of 9,250 in the camp [p. 66]
 Moved to Britain           first group left 29 April 1947,
@@ -550,6 +551,7 @@ Ships                      eight, from near Venice [p. 7]`,
   note:
 `<p><b>Mykola is not named in this book.</b> The text and the index of names were searched. It matters because both officers who signed his 1946 booklet appear to be from the Youth Battalion described here.</p>
 <p>The battalion was a unit of the prison camp, formed after the war had ended. Its members went to school and had their own choir, newspaper and sports teams. It did no fighting.</p>
+<p><b>The schools.</b> The camp had a Secondary Technical School and a trade school with practical classes. The technical school opened three months before Mykola&rsquo;s booklet called him an electrical technician, and later became part of the battalion. The book does not list its subjects or its pupils, so this is a possible place for his training, not a proven one.</p>
 <p>The book does not name the ships.</p>`
 },
 

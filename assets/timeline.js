@@ -60,7 +60,7 @@ const TIMELINE = [
 
 { ev:'proven', when:'28 September 1946', t:'Prisoner at Rimini', where:'British camp for Ukrainian soldiers, Rimini, Italy',
   body:'The camp issued him booklet No. 8553. He was very likely in the camp\u2019s Youth Battalion, a school unit for the youngest prisoners: one of the officers who signed the booklet, Ensign Mykola Ohliuk, belonged to it, and the other appears to be its commander, Captain Mykhailo Dliaboha. The war had been over for more than a year, but these men were held while the Allies decided what to do with them; the Soviet Union wanted them back. The signpost is from a photo he kept, and the family says he took it. It does not name the camp, but it fits Rimini.',
-  fact:['Trade','Electrical technician','As written in the booklet. Two years earlier, in Leipzig, he was a metalworker\u2019s helper.'],
+  fact:['Trade','Electrical technician','As written in the booklet. He told his family that he had learned the trade. It may have been here: the camp opened a technical school on 25 June 1946, and the members of the Youth Battalion all went to school. The book on the camp does not say whether electrical work was taught.'],
   docs:['rimini46','signpost','riminibook'], pics:['rimini46','signpost'] },
 
 { ev:'likely', when:'29 April – 10 June 1947', t:'Shipped to Britain as a prisoner', where:'Venice to Britain',
@@ -85,6 +85,7 @@ const TIMELINE = [
 
 { ev:'proven', when:'April 1976', t:'Living in Trenton', where:'Trenton, New Jersey',
   body:'A residence database places him there in April 1976.',
+  fact:['Trade, from family memory','Electrical work','The family remembers him doing a lot of electrical work in New Jersey, the trade written in his Rimini booklet 30 years earlier. No job record has been found yet.'],
   docs:['res1976'] },
 
 { ev:'proven', when:'28 January 2001', t:'Died', where:'Mercer County, New Jersey; buried at Bordentown',
