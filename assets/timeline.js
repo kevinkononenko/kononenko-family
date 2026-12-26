@@ -57,12 +57,12 @@ const TIMELINE = [
   docs:['rimini46'] },
 
 { ev:'proven', when:'28 September 1946', t:'Prisoner at Rimini', where:'British camp for Ukrainian soldiers, Rimini, Italy',
-  body:'The camp issued him booklet No. 8553. It gives his trade as electrical technician. The war had been over for more than a year, but these men were held while the Allies decided what to do with them; the Soviet Union wanted them back. The signpost is from a photo he kept, and the family says he took it. It does not name the camp, but it fits Rimini.',
-  docs:['rimini46','signpost'], pics:['rimini46','signpost'] },
+  body:'The camp issued him booklet No. 8553. It gives his trade as electrical technician. He was very likely in the camp\u2019s Youth Battalion, a school unit for the youngest prisoners: one of the officers who signed the booklet, Ensign Mykola Ohliuk, belonged to it, and the other appears to be its commander, Captain Mykhailo Dliaboha. The war had been over for more than a year, but these men were held while the Allies decided what to do with them; the Soviet Union wanted them back. The signpost is from a photo he kept, and the family says he took it. It does not name the camp, but it fits Rimini.',
+  docs:['rimini46','signpost','riminibook'], pics:['rimini46','signpost'] },
 
-{ ev:'likely', when:'May – June 1947', t:'Shipped to Britain as a prisoner', where:'Venice to Britain',
-  body:'About 8,500 Ukrainians from Rimini were moved by sea from Venice to prisoner-of-war camps in Britain in these two months. He was at Rimini before the move and in a British camp after it. No list naming him has been seen.',
-  docs:['rimini46','botesdale48'] },
+{ ev:'likely', when:'29 April – 10 June 1947', t:'Shipped to Britain as a prisoner', where:'Venice to Britain',
+  body:'About 8,500 Ukrainians from Rimini were moved to prisoner-of-war camps in Britain. The first group left the camp on 29 April and the last on 10 June, on eight ships from near Venice. He was at Rimini before the move and in a British camp after it. Which ship he took is not known.',
+  docs:['rimini46','botesdale48','riminibook'] },
 
 { ev:'proven', when:'24 August 1948', t:'From prisoner to civilian worker', where:'Prisoner of War Camp 56, Botesdale, Suffolk',
   body:'He signed on as a European Volunteer Worker, agreeing to take the work the Ministry of Labour gave him. The form was stamped at Ipswich and approved by the Home Office. Nothing has been found on where he was sent.',
