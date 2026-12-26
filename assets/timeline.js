@@ -46,11 +46,8 @@ const TIMELINE = [
 { ev:'none', when:'1945 – 1947', t:'The missing years', where:'Not known',
   body:'Nothing has been found for these years. A displaced-person registration form, if one survives, would be the best source, because it asked where a person had lived and worked.' },
 
-{ ev:'likely', when:'About 1947 – 1948', t:'To Britain', where:'England',
-  body:'No record of his arrival has been found. Britain recruited displaced people for coal mining and other industries from 1947, and about 21,000 Ukrainians came that way, most of them in late 1947 and early 1948. A Ukrainian miner at Astley fits that scheme.' },
-
-{ ev:'none', when:'About 1948 – 1954', t:'Coal miner at Astley', where:'Astley Green Colliery, Lancashire',
-  body:'Family memory. The setting fits: in November 1948 Parliament was told that about 450 European workers lived at the Scotia South hostel in Lowton, and that most people there worked at Astley Green. His own colliery or hostel record has not been found.' },
+{ ev:'likely', when:'Probably 1947 – 1948', t:'To Britain', where:'England',
+  body:'No record of his arrival has been found, but he was in England by his marriage in 1953. Britain recruited displaced people as workers from 1947, and about 21,000 Ukrainians came that way, most of them in late 1947 and early 1948.' },
 
 { ev:'proven', when:'April – June 1953', t:'Married Margaret Jones', where:'Leigh, Lancashire',
   body:'The marriage is in the civil index for England and Wales. The full certificate has not been seen; it should give his father\u2019s name, his job and his address.',
