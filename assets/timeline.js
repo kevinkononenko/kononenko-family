@@ -6,6 +6,7 @@
                  the administration he was moving through
        'none'    family memory only; no document found
    docs  record ids from records.js
+   fact  [label, value, note] shown as a highlighted line in the step
    pics  record ids whose photographs are shown in the step
    ────────────────────────────────────────────────────────────── */
 
@@ -50,6 +51,7 @@ const TIMELINE = [
 
 { ev:'likely', when:'Between August 1944 and May 1945', t:'A soldier on the German side', where:'Unit and place not known',
   body:'His camp booklet of 1946 lists him as an infantry rifleman trained on German weapons, so he became a soldier after his work card was issued and before Germany surrendered. The unit was most likely the Galicia Division of the Waffen-SS, because most of the men at Rimini came from it, but no paper names it. Whether he was forced or volunteered is not known, and nothing found shows that he saw combat.',
+  fact:['Trade','Electrical technician','The booklet leaves his post in the army blank, so it does not say whether he did electrical work as a soldier.'],
   docs:['rimini46'] },
 
 { ev:'likely', when:'May 1945 – 1946', t:'Taken prisoner and held in Italy', where:'Probably Bellaria, then Rimini',
@@ -57,7 +59,8 @@ const TIMELINE = [
   docs:['rimini46'] },
 
 { ev:'proven', when:'28 September 1946', t:'Prisoner at Rimini', where:'British camp for Ukrainian soldiers, Rimini, Italy',
-  body:'The camp issued him booklet No. 8553. It gives his trade as electrical technician. He was very likely in the camp\u2019s Youth Battalion, a school unit for the youngest prisoners: one of the officers who signed the booklet, Ensign Mykola Ohliuk, belonged to it, and the other appears to be its commander, Captain Mykhailo Dliaboha. The war had been over for more than a year, but these men were held while the Allies decided what to do with them; the Soviet Union wanted them back. The signpost is from a photo he kept, and the family says he took it. It does not name the camp, but it fits Rimini.',
+  body:'The camp issued him booklet No. 8553. He was very likely in the camp\u2019s Youth Battalion, a school unit for the youngest prisoners: one of the officers who signed the booklet, Ensign Mykola Ohliuk, belonged to it, and the other appears to be its commander, Captain Mykhailo Dliaboha. The war had been over for more than a year, but these men were held while the Allies decided what to do with them; the Soviet Union wanted them back. The signpost is from a photo he kept, and the family says he took it. It does not name the camp, but it fits Rimini.',
+  fact:['Trade','Electrical technician','As written in the booklet. Two years earlier, in Leipzig, he was a metalworker\u2019s helper.'],
   docs:['rimini46','signpost','riminibook'], pics:['rimini46','signpost'] },
 
 { ev:'likely', when:'29 April – 10 June 1947', t:'Shipped to Britain as a prisoner', where:'Venice to Britain',

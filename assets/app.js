@@ -171,6 +171,7 @@ $('tl').innerHTML = TIMELINE.map(s => {
     <h3>${esc(s.t)}</h3>
     <p class="where">${esc(s.where)}</p>
     <p class="body">${esc(s.body)}</p>
+    ${s.fact ? `<p class="fact"><span>${esc(s.fact[0])}</span> <b>${esc(s.fact[1])}</b> <small>${esc(s.fact[2])}</small></p>` : ''}
     ${s.pics ? `<div class="thumbs">${s.pics.map(thumbs).join('')}</div>` : ''}
     <p class="ev"><span class="tag ${s.ev}">${tag}</span>${docs}</p>
   </li>`;

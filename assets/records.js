@@ -523,6 +523,7 @@ Signed by Ohliuk Mykola, ensign and company commander,
 and by a battalion commander, Dliaboha?`,
   note:
 `<p><b>What it shows.</b> Mykola was at Rimini, Italy, in September 1946, listed as an infantryman and trained on German weapons. Rimini was a British camp for Ukrainian soldiers who had surrendered while serving on the German side.</p>
+<p><b>His trade</b> is written as &ldquo;&#1077;&#1083;&#1077;&#1082;&#1090;&#1088;&#1086;&#1090;&#1077;&#1093;&#1085;.&rdquo;, short for electrical technician. The booklet does not say where he learned it.</p>
 <p><b>What it does not show.</b> It names no unit, does not say how or when he joined, and records no combat, wound or award. The entries for his next of kin and his post are blank.</p>
 <p><b>The two signatures</b> point to the camp&rsquo;s Youth Battalion. A <a href="https://diasporiana.org.ua/istoriya/133-persha-ukrayinska-diviziya-una-u-britanskomu-poloni-v-italiyi-rimini-1945-1947-zb-1/" target="_blank" rel="noopener noreferrer">1979 book on the camp</a> shows Mykola Ohliuk among its officers, and gives Captain Mykhailo Dliaboha as its commander on this date. The second signature is harder to read, but his rank and post fit.</p>`
 },
