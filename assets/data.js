@@ -119,7 +119,7 @@ const cards = [
   P('Ivan (John) Kononenko','Іван Кононенко','Not known','Before Mar 2025, place not known',0,'Birth order not known.')]],
 
 ['myk','me',4,'2/3',[
-  P('Mykola Kononenko','Микола Кононенко','27 Jun 1927, Bakaieve','28 Jan 2001; last lived in Mercer County, New Jersey','Bordentown Cemetery, New Jersey','On 23 June 1944 he was registered as Nikolaj, a labourer at the ATG aircraft works in Leipzig-Seehausen, with his parents and three sisters. Family memory: he then built tanks in Italy before going to England. His US Social Security entry gives his birthplace as Bakajewo and names both parents.',[['Grave',FG+'287845928/mykola-kononenko','fgMyk'],['1944 list',AR+'71019687','leipzig44'],['Social security',FS+'6K96-FRYQ','numident'],['1954 arrival',FS+'2HWN-WYN','ny1954m']]),
+  P('Mykola Kononenko','Микола Кононенко','27 Jun 1927, Bakaieve','28 Jan 2001; last lived in Mercer County, New Jersey','Bordentown Cemetery, New Jersey','On 23 June 1944 he was registered as Nikolaj, a labourer at the ATG aircraft works in Leipzig-Seehausen, with his parents and three sisters. He was still there that August. By September 1946 he was a prisoner at Rimini, Italy, listed as an infantryman, and in August 1948 he left a prisoner-of-war camp in Suffolk as a civilian worker. His US Social Security entry gives his birthplace as Bakajewo and names both parents.',[['Grave',FG+'287845928/mykola-kononenko','fgMyk'],['1944 list',AR+'71019687','leipzig44'],['Social security',FS+'6K96-FRYQ','numident'],['1954 arrival',FS+'2HWN-WYN','ny1954m']]),
   'Married April–June 1953, Leigh, Lancashire',
   P('Margaret Jones',0,'2 Aug 1931, Liverpool (per family)','21 Jan 2018, place not found','Bordentown Cemetery, New Jersey',0,[['Marriage','https://www.freebmd.org.uk/cgi/search.pl','mar1953'],['Grave',FG+'287845943/margaret-kononenko'],['1954 arrival',FS+'2HWN-WYJ','ny1954g']])]],
 
@@ -207,7 +207,7 @@ const links = [
 const disagreements = [
   ['Volodymyr Kononenko','Born 13 July 1893 (old calendar), from the baptism','15 July 1893, "Kaniwzi" (1944 Leipzig list)'],
   ['Marfa Mishalow','Born 28 August 1897, Chornobai','20 September 1897, "Poltawa" (1944 list), and 27 September 1902 on another paper'],
-  ['Mykola Kononenko','Born 27 June 1927, Bakaieve','8 October 1927, "Poltawa" (1944 list)'],
+  ['Mykola Kononenko','Born 27 June 1927, Bakaieve','8 October 1927, "Poltawa" (1944 list), and 27 January 1927 (1944 work card and 1946 Rimini booklet)'],
   ['Alexandra Lewchenko','Born 18 March 1930, Chornobai','5 August 1930, "Poltawa" (1944 list)'],
   ['Nadia Kirichenko','Born 4 June 1936, Chornobai or Dubynka','30 September 1935, "Poltawa" (1944 list). Marfa\u2019s Augsburg card says Chornobai, her own says Dubynka, and her obituary says Poltava'],
   ['Marko Mishalow','Died August 1995','8 August (Encyclopedia of Modern Ukraine) or 5 August (Find a Grave)'],

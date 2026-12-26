@@ -11,6 +11,9 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&':'&amp;','<':'&lt;','>'
 
 const dlg = $('doc'), body = $('docbody');
 
+const pics = r => (r.img || []).map(i =>
+  `<img src="assets/img/${esc(i[0])}" alt="${esc(i[1])}" loading="lazy">`);
+
 function facsimile(r) {
   if (r.table) {
     const t = r.table;
@@ -36,10 +39,11 @@ function openDoc(id) {
   body.innerHTML =
     `<h2>${esc(r.t)}</h2>
      <p class="docmeta"><b>${esc(r.d)}</b> &middot; ${esc(r.r)}</p>
+     ${r.img ? `<div class="docpics">${pics(r).join('')}</div>` : ''}
      ${facsimile(r)}
      ${r.note ? `<div class="docnote">${r.note}</div>` : ''}
-     <p class="doccite"><b>Citation.</b> ${esc(r.c)}<br>
-       <a href="${esc(r.u)}" target="_blank" rel="noopener noreferrer">Open the original at ${esc(r.r.split(' (')[0].split(',')[0])} &rarr;</a></p>`;
+     <p class="doccite"><b>Citation.</b> ${esc(r.c)}${r.u ? `<br>
+       <a href="${esc(r.u)}" target="_blank" rel="noopener noreferrer">Open the original at ${esc(r.r.split(' (')[0].split(',')[0])} &rarr;</a>` : ''}</p>`;
   dlg.showModal();
   body.parentElement.scrollTop = 0;
 }
@@ -152,6 +156,11 @@ $('dis').innerHTML = disagreements.map(r =>
 $('legend').innerHTML = LEGEND.map(([c, t]) =>
   `<span><i class="dot ${c}"></i>${esc(t)}</span>`).join('');
 
+const thumbs = id => pics(RECORDS[id]).map(i =>
+  `<button class="thumb" data-doc="${esc(id)}">${i}</button>`).join('');
+
+document.querySelectorAll('[data-thumbs]').forEach(e => { e.innerHTML = thumbs(e.dataset.thumbs); });
+
 $('tl').innerHTML = TIMELINE.map(s => {
   const tag = { proven: 'Document', likely: 'Inferred', none: 'No document' }[s.ev];
   const docs = (s.docs || []).map(id => RECORDS[id]
@@ -162,6 +171,7 @@ $('tl').innerHTML = TIMELINE.map(s => {
     <h3>${esc(s.t)}</h3>
     <p class="where">${esc(s.where)}</p>
     <p class="body">${esc(s.body)}</p>
+    ${s.pics ? `<div class="thumbs">${s.pics.map(thumbs).join('')}</div>` : ''}
     <p class="ev"><span class="tag ${s.ev}">${tag}</span>${docs}</p>
   </li>`;
 }).join('');

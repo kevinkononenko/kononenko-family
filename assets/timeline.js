@@ -6,6 +6,7 @@
                  the administration he was moving through
        'none'    family memory only; no document found
    docs  record ids from records.js
+   pics  record ids whose photographs are shown in the step
    ────────────────────────────────────────────────────────────── */
 
 const LEGEND = [
@@ -17,8 +18,8 @@ const LEGEND = [
 const TIMELINE = [
 
 { ev:'proven', when:'27 June 1927', t:'Born', where:'Bakaieve, Chornobai district, now Cherkasy oblast, Ukraine',
-  body:'His United States Social Security entry gives this date, a birthplace of \u201cBakajewo Cho\u2026\u201d, and both parents\u2019 names. The death index and his grave memorial have the same date. No Ukrainian birth record has been found.',
-  docs:['numident','ssdi','fgMyk'] },
+  body:'His United States Social Security entry gives this date, a birthplace of \u201cBakajewo Cho\u2026\u201d, and both parents\u2019 names. The death index and his grave memorial have the same date. His 1944 work card and 1946 camp booklet say 27 January 1927 instead. No Ukrainian birth record has been found.',
+  docs:['numident','ssdi','fgMyk','workcard44','rimini46'] },
 
 { ev:'likely', when:'1927 – 1943', t:'Childhood', where:'Bakaieve',
   body:'No record of him from these years has been found. The 1944 Leipzig list gives the family\u2019s last address in Ukraine as Bakaieve, the village named as his birthplace. The Germans occupied Chornobai on 19 September 1941, when he was 14.',
@@ -29,25 +30,39 @@ const TIMELINE = [
   docs:['leipzig44'] },
 
 { ev:'proven', when:'14 May – 22 June 1944', t:'Transit camp in Leipzig', where:'Riebeckstraße 63, Leipzig',
-  body:'The heading of the Leipzig list gives this as the last address of the people on it. Riebeckstraße 63 was the city workhouse, used as Leipzig\u2019s central transit camp for forced labourers.',
-  docs:['leipzig44'] },
+  body:'The heading of the Leipzig list gives this as the last address of the people on it. Riebeckstraße 63 was the city workhouse, used as Leipzig\u2019s central transit camp for forced labourers. His work card also has him in Germany since 14 May 1944, on transport No. 408.',
+  docs:['leipzig44','workcard44'] },
 
 { ev:'proven', when:'23 June 1944', t:'Registered at an aircraft factory', where:'ATG Works 3, Leipzig-Seehausen',
   body:'Mykola is on line 74 with his parents and sisters, four days before he turned 17. His occupation is given as \u201cH.-Arb.\u201d, most likely Hilfsarbeiter, an unskilled labourer. ATG was a Leipzig arms firm that built aircraft with forced labour. The list has his birth date as 8 October 1927.',
   docs:['leipzig44'] },
 
-{ ev:'none', when:'After June 1944', t:'Building tanks in Italy', where:'Italy, place not known',
-  body:'This is family memory. No document placing him in Italy has been found.' },
+{ ev:'proven', when:'8 August 1944', t:'Still a forced labourer in Leipzig', where:'ATG Maschinenbau, Schönauer Straße 101, Leipzig',
+  body:'The Leipzig employment office issued him a work card as an Ostarbeiter, the German label for workers taken from the occupied Soviet lands. He was a metalworker\u2019s helper.',
+  docs:['workcard44'], pics:['workcard44'] },
 
 { ev:'likely', when:'After June 1944', t:'Separated from his mother and sisters', where:'Place not known',
-  body:'The family was still together on 23 June 1944. After the war Marfa and Nadia have cards from Augsburg, in the American zone of Germany, and Mykola went to England. Marfa\u2019s card calls her a widow.',
+  body:'The family was still together on 23 June 1944. After the war Marfa and Nadia have cards from Augsburg, in the American zone of Germany, while Mykola was held in Italy. Marfa\u2019s card calls her a widow.',
   docs:['augsMarfa','augsNadia'] },
 
-{ ev:'none', when:'1945 – 1947', t:'The missing years', where:'Not known',
-  body:'Nothing has been found for these years. A displaced-person registration form, if one survives, would be the best source, because it asked where a person had lived and worked.' },
+{ ev:'likely', when:'Between August 1944 and May 1945', t:'A soldier on the German side', where:'Unit and place not known',
+  body:'His camp booklet of 1946 lists him as an infantry rifleman trained on German weapons, so he became a soldier after his work card was issued and before Germany surrendered. The unit was most likely the Galicia Division of the Waffen-SS, because most of the men at Rimini came from it, but no paper names it. Whether he was forced or volunteered is not known, and nothing found shows that he saw combat.',
+  docs:['rimini46'] },
 
-{ ev:'likely', when:'Probably 1947 – 1948', t:'To Britain', where:'England',
-  body:'No record of his arrival has been found, but he was in England by his marriage in 1953. Britain recruited displaced people as workers from 1947, and about 21,000 Ukrainians came that way, most of them in late 1947 and early 1948.' },
+{ ev:'proven', when:'28 September 1946', t:'Prisoner at Rimini', where:'British camp for Ukrainian soldiers, Rimini, Italy',
+  body:'The camp issued him booklet No. 8553. It gives his trade as electrical technician. The war had been over for more than a year, but these men were held while the Allies decided what to do with them; the Soviet Union wanted them back.',
+  docs:['rimini46'], pics:['rimini46'] },
+
+{ ev:'none', when:'Date not known', t:'Building tanks in Italy', where:'Italy, place not known',
+  body:'This is family memory. His papers do place him in Italy, but as a prisoner after the war. The only factory work they record is in Leipzig.' },
+
+{ ev:'likely', when:'May – June 1947', t:'Shipped to Britain as a prisoner', where:'Venice to Britain',
+  body:'About 8,500 Ukrainians from Rimini were moved by sea from Venice to prisoner-of-war camps in Britain in these two months. He was at Rimini before the move and in a British camp after it. No list naming him has been seen.',
+  docs:['rimini46','botesdale48'] },
+
+{ ev:'proven', when:'24 August 1948', t:'From prisoner to civilian worker', where:'Prisoner of War Camp 56, Botesdale, Suffolk',
+  body:'He signed on as a European Volunteer Worker, agreeing to take the work the Ministry of Labour gave him. The form was stamped at Ipswich and approved by the Home Office. Nothing has been found on where he was sent.',
+  docs:['botesdale48'], pics:['botesdale48'] },
 
 { ev:'proven', when:'April – June 1953', t:'Married Margaret Jones', where:'Leigh, Lancashire',
   body:'The marriage is in the civil index for England and Wales. The full certificate has not been seen; it should give his father\u2019s name, his job and his address.',

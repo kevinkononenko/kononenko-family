@@ -10,7 +10,7 @@ Two views:
 - **The family tree** — a pan-and-zoom chart, with line styles showing how
   certain each link is, followed by the conflicts, the gaps and the people
   found but not placed.
-- **Mykola's path** — fourteen steps from birth to burial, each graded by
+- **Mykola's path** — seventeen steps from birth to burial, each graded by
   what actually proves it.
 
 ## Running it
@@ -46,7 +46,8 @@ index.html            the shell: header, tabs, both views, footer
 assets/style.css      all styling
 assets/records.js     the document catalogue — transcriptions and citations
 assets/data.js        the people, the links between them, the conflicts
-assets/timeline.js    Mykola's fourteen steps
+assets/timeline.js    Mykola's seventeen steps
+assets/img/           photographs of papers kept by the family
 assets/app.js         tabs, tree drawing, timeline, document panel
 robots.txt
 ```
@@ -80,7 +81,9 @@ panel says which, and the difference matters.
 
 ## On record images
 
-Scans are deliberately **not** reproduced here.
+The pictures in `assets/img/` are the family's own papers, with fingerprints
+cropped out and photo metadata removed. Scans from archives are deliberately
+**not** reproduced.
 
 | Source | Position |
 | --- | --- |
@@ -88,8 +91,8 @@ Scans are deliberately **not** reproduced here.
 | Find a Grave | Photographs belong to the contributors who took them. |
 | Arolsen Archives | Documents whose originals they hold **may** be published without separate permission, provided you notify them of where it is published, cite their format, and handle personal data lawfully. |
 
-So records appear as cards with a citation and a link. Three were read from
-the document image: the 1858 household, Dionisii's 1877 baptism and the 1944
+So archive records appear as cards with a citation and a link. Three were read from
+the archive's image: the 1858 household, Dionisii's 1877 baptism and the 1944
 Leipzig list. The rest summarise index entries and are not transcriptions.
 
 Line 77 of the Leipzig list is withheld because that person is living. If you

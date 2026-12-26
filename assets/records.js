@@ -1,18 +1,19 @@
 /* ──────────────────────────────────────────────────────────────
    RECORDS — the document catalogue.
 
-   Scans are not reproduced here. FamilySearch permits personal use
+   Scans from archives are not reproduced here. FamilySearch permits personal use
    only and not republication, and its Cherkasy church-book images
    additionally sit behind a sign-in. Find a Grave photographs belong
    to their contributors. Documents whose originals are held by the
    Arolsen Archives may be published, with the details of living
-   people withheld.
+   people withheld. The family's own papers are shown as photographs.
 
    Each entry:
      t     title
      d     date of the document
      r     repository
-     u     link to the original
+     u     link to the original (left out for family papers)
+     img   [[file, alt text], …] photographs of the family's own papers
      c     citation
      seen  'original' = read from the document image
            'index'    = taken from the repository's index entry only
@@ -458,6 +459,120 @@ fgMarfa: {
 28 August 1897  —  10 September 1987
 Morrisville Cemetery, Pennsylvania`,
   note: `<p>Buried under the surname of her second husband, Semen Schpatschenko. The 1944 Leipzig list gives her birth date as 20 September 1897 instead.</p>`
+},
+
+/* ───────────── papers kept by the family ───────────── */
+workcard44: {
+  t: 'German work card — Nikolai Kononenko',
+  d: 'Issued 8 August 1944',
+  r: 'Family papers',
+  c: 'Arbeitskarte No. 6990, Arbeitsamt Leipzig, 8 August 1944. Kept by Mykola Kononenko; photographed by the family, December 2026.',
+  seen: 'original',
+  img: [['workcard-1944.jpg','Typed German work card for Nikolai Kononenko, issued in Leipzig on 8 August 1944'],
+        ['workcard-1944-photo.jpg','The photo side of the work card: Mykola with the number L6990, police stamps of Leipzig, and his signature']],
+  text:
+`[In translation]
+Work card No. 6990
+Surname             Kononenko
+First name          Nikolai
+Born                27.1.1927 in Bakajewa
+                    male, single
+Nationality         unclear, Ostarbeiter
+Came from           occupied eastern territories
+Home                Bakajewa, district Poltawa
+Employed as         metalworker's helper – 23 A 5
+Work book No.       A 265/015293
+Workplace           ATG Maschinenbau G.m.b.H.,
+                    Leipzig W 32, Schönauer Str. 101
+Transport No.       408
+In Germany since    14.5.44
+Issued              8 Aug. 1944, Leipzig employment office`,
+  note:
+`<p><b>What it adds.</b> He was still a forced labourer in Leipzig in August 1944. The date he entered Germany, 14 May 1944, is the day the Leipzig list has the family moving into the transit camp.</p>
+<p><b>Ostarbeiter</b>, &ldquo;eastern worker&rdquo;, was the German label for people taken from the occupied Soviet lands to work.</p>
+<p><b>The birth date</b> is 27 January 1927, not 27 June as in his American records.</p>
+<p>His fingerprints, on the same side as the photograph, have been left out of the picture.</p>`
+},
+
+rimini46: {
+  t: 'Rimini camp booklet — Mykola Kononenko',
+  d: '28 September 1946',
+  r: 'Family papers',
+  c: 'Ukrainian military identity booklet No. 8553, Rimini, 28 September 1946. Kept by Mykola Kononenko; photographed by the family, December 2026.',
+  seen: 'original',
+  img: [['rimini-1946.jpg','Blue booklet in Ukrainian with a photograph of Mykola, dated Rimini, 28 September 1946']],
+  text:
+`[In translation. Handwriting; doubtful readings marked ?]
+No. 8553
+Height 1.65 m · face round · eyes brown? · hair chestnut
+Distinguishing marks       none
+Name                       Kononenko Mykola, 27.1.1927
+                           [the month has been written over]
+Rank and branch            rifleman, infantry
+Date of promotion          –
+Address of next of kin     –
+Education                  incomplete secondary
+Trade                      electrical technician
+Post in the army           –
+Military training          infantry: rifle 98, machine gun 42,
+                           pistol 38, submachine gun 34?
+Military awards            –
+Blood group                –
+Rimini, 28 September 1946
+Signed by the company commander, Ohliuk? Mykola,
+and by a battalion commander, signature not read`,
+  note:
+`<p><b>What it shows.</b> Mykola was at Rimini, Italy, in September 1946, listed as an infantryman and trained on German weapons. Rimini was a British camp for Ukrainian soldiers who had surrendered while serving on the German side.</p>
+<p><b>What it does not show.</b> It names no unit, does not say how or when he joined, and records no combat, wound or award. The entries for his next of kin and his post are blank.</p>`
+},
+
+botesdale48: {
+  t: 'Declaration by the Worker — Mykola Kononenko',
+  d: '24 August 1948',
+  r: 'Family papers',
+  c: 'Declaration by the Worker, Ministry of Labour and National Service, 24 August 1948, stamped at Ipswich. Kept by Mykola Kononenko; photographed by the family, December 2026.',
+  seen: 'original',
+  img: [['botesdale-1948.jpg','British declaration form in English and Ukrainian signed by Mykola Kononenko on 24 August 1948']],
+  text:
+`Signed                      M. Kononenko
+Date                        24 AUG 1948
+Full name                   KONONENKO Mykola
+Age                         21
+Camp at which registered    56 P.O.W. CAMP, Botesdale Camp,
+                            Botesdale, Diss, Norfolk
+"Accepted as an EVW subject to Medical Examination"
+Stamps   Employment Exchange, Ipswich, 24 AUG 1948
+         Immigration Officer, Harwich, 24 AUG 1948
+         Approved, Home Office
+         Ipswich Medical Board ("Medically approved")
+         14 SEP 1948`,
+  note:
+`<p>This is the paper that turned him from a prisoner of war into a civilian worker. <b>EVW</b> stands for European Volunteer Worker. By signing, he agreed to take work as the Ministry of Labour directed and not to change it without consent.</p>
+<p><b>The Harwich stamp</b> has the same date as the Ipswich ones and his camp was already in Suffolk, so it looks like paperwork and not the day he landed.</p>
+<p><b>His age</b>, 21, fits a birth date in January or June 1927, but not the 8 October 1927 of the Leipzig list.</p>`
+},
+
+portrait: {
+  t: 'Portrait with a number tag',
+  d: 'Not dated',
+  r: 'Family papers',
+  c: 'Photograph of Mykola Kononenko, date and place not known. Kept by him; identified and photographed by the family, December 2026.',
+  seen: 'original',
+  img: [['portrait-289.jpg','Mykola as a young man in a worn work shirt with a tag numbered 289 on his pocket']],
+  note:
+`<p>The family identifies this as Mykola. The tag reads 289 with part of another digit in front, most likely a 3 or an 8, so the full number may be 3289 or 8289. It matches neither his Leipzig work card (6990) nor his Rimini booklet (8553). Where and when it was taken is not known.</p>`
+},
+
+capbadge: {
+  t: 'German Army cap badge',
+  d: 'About 1943 – 1945, if original',
+  r: 'Kept by the family',
+  c: 'Cloth cap badge, photographed by the family, December 2026.',
+  seen: 'original',
+  img: [['cap-badge.jpg','Cloth badge with the German Army eagle and swastika above a black, white and red cockade']],
+  note:
+`<p><b>It is not known whether this was Mykola&rsquo;s.</b> It is the German Army pattern made for the 1943 field cap, with the eagle above a black, white and red cockade. The Waffen-SS had its own cap badge, with a different eagle and a skull.</p>
+<p>If it was his, he may have served in an army unit, been issued an army cap, or picked it up as a keepsake. It has not been examined, so it cannot be called a wartime original.</p>`
 }
 
 };
