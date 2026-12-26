@@ -11,8 +11,7 @@
 
 const LEGEND = [
   ['proven', 'A document names him'],
-  ['likely', 'Inferred from other records'],
-  ['none', 'Family memory only — no document']
+  ['likely', 'Inferred from other records']
 ];
 
 const TIMELINE = [
@@ -49,12 +48,13 @@ const TIMELINE = [
   body:'His camp booklet of 1946 lists him as an infantry rifleman trained on German weapons, so he became a soldier after his work card was issued and before Germany surrendered. The unit was most likely the Galicia Division of the Waffen-SS, because most of the men at Rimini came from it, but no paper names it. Whether he was forced or volunteered is not known, and nothing found shows that he saw combat.',
   docs:['rimini46'] },
 
+{ ev:'likely', when:'May 1945 – 1946', t:'Taken prisoner and held in Italy', where:'Probably Bellaria, then Rimini',
+  body:'Most of the men later at Rimini surrendered to the British in Austria in May 1945. They were moved to a camp near Bellaria, on the Italian coast, and in October 1945 to Rimini, a short distance away. If he was with them, this was his route. His own papers first place him in Italy in September 1946.',
+  docs:['rimini46'] },
+
 { ev:'proven', when:'28 September 1946', t:'Prisoner at Rimini', where:'British camp for Ukrainian soldiers, Rimini, Italy',
   body:'The camp issued him booklet No. 8553. It gives his trade as electrical technician. The war had been over for more than a year, but these men were held while the Allies decided what to do with them; the Soviet Union wanted them back.',
   docs:['rimini46'], pics:['rimini46'] },
-
-{ ev:'none', when:'Date not known', t:'Building tanks in Italy', where:'Italy, place not known',
-  body:'This is family memory. His papers do place him in Italy, but as a prisoner after the war. The only factory work they record is in Leipzig.' },
 
 { ev:'likely', when:'May – June 1947', t:'Shipped to Britain as a prisoner', where:'Venice to Britain',
   body:'About 8,500 Ukrainians from Rimini were moved by sea from Venice to prisoner-of-war camps in Britain in these two months. He was at Rimini before the move and in a British camp after it. No list naming him has been seen.',
