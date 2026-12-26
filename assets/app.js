@@ -12,7 +12,7 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&':'&amp;','<':'&lt;','>'
 const dlg = $('doc'), body = $('docbody');
 
 const pics = r => (r.img || []).map(i =>
-  `<img src="assets/img/${esc(i[0])}" alt="${esc(i[1])}" loading="lazy">`);
+  `<img src="assets/img/${esc(i[0])}" alt="${esc(i[1])}">`);
 
 function facsimile(r) {
   if (r.table) {
@@ -207,7 +207,9 @@ tabs.forEach(t => {
   };
 });
 
-show(location.hash === '#path' ? 'path' : 'tree', false);
+show(['#path', '#next'].includes(location.hash) ? 'path' : 'tree', false);
+// Wait for the pictures, so the section does not move after the jump.
+if (location.hash === '#next') addEventListener('load', () => document.getElementById('next').scrollIntoView({ behavior: 'instant' }));
 new ResizeObserver(draw).observe(tree);
 
 })();

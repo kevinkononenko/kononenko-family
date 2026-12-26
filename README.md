@@ -11,7 +11,8 @@ Two views:
   certain each link is, followed by the conflicts, the gaps and the people
   found but not placed.
 - **Mykola's path** — eighteen steps from birth to burial, each graded by
-  what actually proves it.
+  what actually proves it. Below the timeline, "Where to look next" ranks the
+  sources most likely to fill the gaps (`index.html#next`).
 
 ## Running it
 
