@@ -627,18 +627,6 @@ Working Company
 To Church`,
   note:
 `<p>The signs are in Ukrainian and English. The photograph does not name the camp, but the street name and the regiments fit descriptions of the Ukrainian camp at Rimini, where Mykola was held in September 1946.</p>`
-},
-
-capbadge: {
-  t: 'German Army cap badge',
-  d: 'About 1943 – 1945, if original',
-  r: 'Kept by the family',
-  c: 'Cloth cap badge, photographed by the family, December 2026.',
-  seen: 'original',
-  img: [['cap-badge.jpg','Cloth badge with the German Army eagle and swastika above a black, white and red cockade']],
-  note:
-`<p><b>It is not known whether this was Mykola&rsquo;s.</b> It is the German Army pattern made for the 1943 field cap, with the eagle above a black, white and red cockade. The Waffen-SS had its own cap badge, with a different eagle and a skull.</p>
-<p>If it was his, he may have served in an army unit, been issued an army cap, or picked it up as a keepsake. It has not been examined, so it cannot be called a wartime original.</p>`
 }
 
 };
